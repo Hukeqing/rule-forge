@@ -1,7 +1,6 @@
 name: Docker
 domains:
-  # Docker Desktop 使用的第三方登录、错误上报和支持服务
-  - cdn.auth0.com
+  # Docker Desktop 使用的第三方错误上报和支持服务
   - notify.bugsnag.com
   - sessions.bugsnag.com
   - docker-pinata-support.s3.amazonaws.com
